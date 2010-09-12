@@ -15,7 +15,9 @@ h2. Installing
 
 RedCloth 4.0 is in the pre-release testing stages.  Install it with:
 
-bc. $ gem install RedCloth --source http://code.whytheluckystiff.net
+<pre><code>$ gem install RedCloth --source http://code.whytheluckystiff.net</code></pre>
+
+RedCloth::VERSION
 
 h2. Bugs and contributions
 
