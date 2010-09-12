@@ -11,9 +11,15 @@ RedCloth is a module for using Textile in Ruby. Textile is a simple text format 
 
 Textile is used on "wikis":http://wiki.rubyonrails.org/rails, "blogging engines":http://mephistoblog.com/, "bug trackers":http://lighthouseapp.com/, this site--pretty much everywhere.
 
+h2. Installing
+
+RedCloth 4.0 is in the pre-release testing stages.  Install it with:
+
+bc. $ gem install RedCloth --source http://code.whytheluckystiff.net
+
 h2. Bugs and contributions
 
-"Bug tracking is on Lighthouse":http://jgarber.lighthouseapp.com/projects/13054-redcloth Please only report bugs about RedCloth 4.0.  The 3.0.4 version's bugs are "many":http://code.whytheluckystiff.net/redcloth/report/2 and "well-known":http://wiki.rubyonrails.com/rails/pages/RedCloth
+"Bug tracking is on Lighthouse":http://jgarber.lighthouseapp.com/projects/13054-redcloth *Please only report bugs about RedCloth 4.0.*  The 3.0.4 version's bugs are "many":http://code.whytheluckystiff.net/redcloth/report/2 and "well-known":http://wiki.rubyonrails.com/rails/pages/RedCloth
 
 If you have a change you would like to contribute:
 
