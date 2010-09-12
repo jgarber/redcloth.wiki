@@ -2,7 +2,7 @@ h2. About RedCloth
 
 RedCloth is a module for using Textile in Ruby. Textile is a simple text format that can be converted to HTML.
 
-| textile | to | html |
+|_. textile |_. to |_. html |
 | ==_emphasized_== | -> | _emphasized_ |
 | ==*strong*== | -> | _strong_ |
 | "Google":http://google.com | -> | Google |
