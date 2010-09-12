@@ -1,3 +1,5 @@
-The official wiki is at: "code.whytheluckystiff.net/redcloth":http://code.whytheluckystiff.net/redcloth/wiki
+h1. RedCloth - humane text for Ruby
 
 "Bug tracking is on Lighthouse":http://jgarber.lighthouseapp.com/projects/13054-redcloth 
+
+The official wiki is at: "code.whytheluckystiff.net/redcloth":http://code.whytheluckystiff.net/redcloth/wiki
