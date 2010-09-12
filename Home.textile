@@ -1,6 +1,6 @@
 h2. About RedCloth
 
-RedCloth is a module for using Textile in Ruby. Textile is a simple text format that can be converted to HTML.
+RedCloth is a module for using Textile in Ruby. Textile is a simple text format that can be converted to HTML. It's used on "wikis":http://wiki.rubyonrails.org/rails, "blogging engines":http://mephistoblog.com/, "bug trackers":http://lighthouseapp.com/, this site--pretty much everywhere.
 
 |_. textile |_. to |_. html |
 | ==_emphasized_== | -> | _emphasized_ |
@@ -8,8 +8,6 @@ RedCloth is a module for using Textile in Ruby. Textile is a simple text format 
 | =="Ruby on Rails":http://www.rubyonrails.org== | -> | "Ruby on Rails":http://www.rubyonrails.org |
 | <notextile>* one<br/> * another</notextile> | -> | <ul><li>one</li><li>another</li></ul> |
 | <notextile># one<br/> # two</notextile> | -> | <ol><li>one</li><li>two</li></ol> |
-
-Textile is used on "wikis":http://wiki.rubyonrails.org/rails, "blogging engines":http://mephistoblog.com/, "bug trackers":http://lighthouseapp.com/, this site--pretty much everywhere.
 
 h2. Installing
 
