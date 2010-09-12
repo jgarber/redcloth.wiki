@@ -33,7 +33,7 @@ You'll need "Ragel 6.2":http://www.cs.queensu.ca/~thurston/ragel/ to compile it.
 
 h2. Bugs and contributions
 
-"Bug tracking is on Lighthouse":http://jgarber.lighthouseapp.com/projects/13054-redcloth. *Please only report bugs about RedCloth 4.0.*  The 3.0.4 version's bugs are "many":http://code.whytheluckystiff.net/redcloth/report/2 and "well-known":http://wiki.rubyonrails.com/rails/pages/RedCloth
+"Bug tracking is on Lighthouse":http://jgarber.lighthouseapp.com/projects/13054-redcloth. *Please only report bugs about RedCloth 4.0.*  The 3.0.4 version's bugs are "many":http://code.whytheluckystiff.net/redcloth/report/2 and "well-known":http://wiki.rubyonrails.com/rails/pages/RedCloth3
 
 If you have a change you would like to contribute:
 
