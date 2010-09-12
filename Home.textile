@@ -13,9 +13,7 @@ h2. Installing
 
 h3. Using RubyGems
 
-RedCloth 4.0 has not yet been released.  It is in the pre-release testing stages.  Try it out with:
-
-<pre><code>$ gem install RedCloth --source http://code.whytheluckystiff.net</code></pre>
+<pre><code>$ gem install RedCloth</code></pre>
 
 _*NB:* RedCloth is CamelCase, not lowercase.  Do a @gem install redcloth@ and you'll get @ERROR:  could not find redcloth locally or in a repository@._
 
