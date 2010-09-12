@@ -17,7 +17,7 @@ RedCloth 4.0 has not yet been released.  It is in the pre-release testing stages
 
 h2. Bugs and contributions
 
-"Bug tracking is on Lighthouse":http://jgarber.lighthouseapp.com/projects/13054-redcloth *Please only report bugs about RedCloth 4.0.*  The 3.0.4 version's bugs are "many":http://code.whytheluckystiff.net/redcloth/report/2 and "well-known":http://wiki.rubyonrails.com/rails/pages/RedCloth
+"Bug tracking is on Lighthouse":http://jgarber.lighthouseapp.com/projects/13054-redcloth. *Please only report bugs about RedCloth 4.0.*  The 3.0.4 version's bugs are "many":http://code.whytheluckystiff.net/redcloth/report/2 and "well-known":http://wiki.rubyonrails.com/rails/pages/RedCloth
 
 If you have a change you would like to contribute:
 
