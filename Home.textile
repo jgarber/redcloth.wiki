@@ -1,4 +1,13 @@
-h1. RedCloth - humane text for Ruby
+h2. About RedCloth
+
+RedCloth is a module for using Textile in Ruby. Textile is a simple text format that can be converted to HTML.
+
+| textile | to | html |
+| ==_emphasized_== | -> | _emphasized_ |
+| ==*strong*== | -> | _strong_ |
+| "Google":http://google.com | -> | Google |
+
+h2. Bug tracking
 
 "Bug tracking is on Lighthouse":http://jgarber.lighthouseapp.com/projects/13054-redcloth 
 
