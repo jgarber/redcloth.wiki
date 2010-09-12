@@ -9,7 +9,7 @@ RedCloth is a module for using Textile in Ruby. Textile is a simple text format 
 | <notextile>* an item<br/> * and another</notextile> | -> | <ul><li>an item</li><li>and another</li></ul> |
 | <notextile># one<br/> # two</notextile> | -> | <ol><li>one</li><li>two</li></ol> |
 
-Try it out at the "RedCloth Textile Dingus":/try-redcloth/
+Try it out at the "RedCloth Textile Dingus":http://redcloth.org/try-redcloth/
 
 h2. Installing
 
