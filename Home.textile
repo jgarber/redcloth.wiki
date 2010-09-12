@@ -13,8 +13,7 @@ Textile is used on "wikis":http://wiki.rubyonrails.org/rails, "blogging engines"
 
 h2. Installing
 
-RedCloth 4.0 has not yet been released.  It is in the pre-release testing stages.  
-Try it out with:
+RedCloth 4.0 has not yet been released.  It is in the pre-release testing stages.  Try it out with:
 
 <pre><code>$ gem install RedCloth --source http://code.whytheluckystiff.net</code></pre>
 
