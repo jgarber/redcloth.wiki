@@ -5,7 +5,10 @@ RedCloth is a module for using Textile in Ruby. Textile is a simple text format 
 |_. textile |_. to |_. html |
 | ==_emphasized_== | -> | _emphasized_ |
 | ==*strong*== | -> | _strong_ |
-| "Google":http://google.com | -> | Google |
+| =="Ruby on Rails":http://www.rubyonrails.org== | -> | "Ruby on Rails":http://www.rubyonrails.org |
+| ==*==One<br> ==*==Two | <ul><li>One</li><li>Two</li></ul> |
+
+Textile is used on 
 
 h2. Bug tracking
 
