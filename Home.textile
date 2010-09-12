@@ -29,7 +29,7 @@ $ rake install
 </pre>
 </code>
 
-You'll need "Ragel 6.2":http://www.cs.queensu.ca/~thurston/ragel/ to compile it.
+You'll need the latest "Ragel":http://www.cs.queensu.ca/~thurston/ragel/ to compile it.
 
 h2. Bugs and contributions
 
