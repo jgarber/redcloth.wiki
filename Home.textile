@@ -17,7 +17,7 @@ RedCloth 4.0 has not yet been released.  It is in the pre-release testing stages
 
 _*NB:* RedCloth is CamelCase, not lowercase.  Do a @gem install redcloth@ and you'll get @ERROR:  could not find redcloth locally or in a repository@._
 
-To compile the latest from source code, get it from the repository: 
+To install from source, get it from the repository: 
 
 <pre>
 <code>
@@ -27,7 +27,7 @@ $ rake install
 </pre>
 </code>
 
-You'll need "Ragel 6.2":http://www.cs.queensu.ca/~thurston/ragel/ to compile it from source.
+You'll need "Ragel 6.2":http://www.cs.queensu.ca/~thurston/ragel/ to compile it.
 
 h2. Bugs and contributions
 
