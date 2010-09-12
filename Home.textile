@@ -15,6 +15,8 @@ RedCloth 4.0 has not yet been released.  It is in the pre-release testing stages
 
 <pre><code>$ gem install RedCloth --source http://code.whytheluckystiff.net</code></pre>
 
+*NB:* RedCloth is CamelCase, not lowercase.  Do a @gem install redcloth@ and you'll get @ERROR:  could not find redcloth locally or in a repository@.
+
 h2. Bugs and contributions
 
 "Bug tracking is on Lighthouse":http://jgarber.lighthouseapp.com/projects/13054-redcloth. *Please only report bugs about RedCloth 4.0.*  The 3.0.4 version's bugs are "many":http://code.whytheluckystiff.net/redcloth/report/2 and "well-known":http://wiki.rubyonrails.com/rails/pages/RedCloth
@@ -26,3 +28,7 @@ If you have a change you would like to contribute:
 # add tests to show how the expected behavior is not occurring
 # write code until the tests pass
 # send a pull request on GitHub
+
+h2. Community
+
+Have a question about RedCloth or want to follow its latest developments?  Join "the mailing list":http://rubyforge.org/mailman/listinfo/redcloth-upwards.
