@@ -17,7 +17,7 @@ h3. Using RubyGems
 
 <pre><code>$ gem install RedCloth</code></pre>
 
-_*NB:* RedCloth is CamelCase, not lowercase.  Do a @gem install redcloth@ and you'll get @ERROR:  could not find redcloth locally or in a repository@._
+_*NB:* RedCloth is UpperCamelCase, not lowercase.  If you try @gem install redcloth@ you'll get @ERROR:  could not find redcloth locally or in a repository@._
 
 h3. From source
 
