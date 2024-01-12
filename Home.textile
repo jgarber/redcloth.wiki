@@ -1,6 +1,6 @@
 h2. About RedCloth
 
-RedCloth is a module for using Textile in Ruby. Textile is a simple text format that can be converted to HTML. It's used on "wikis":http://wiki.rubyonrails.org/rails, "blogging engines":http://mephistoblog.com/, "bug trackers":http://lighthouseapp.com/, this site--pretty much everywhere.
+RedCloth is a module for using Textile in Ruby. Textile is a simple text format that can be converted to HTML. It's used on wikis, "blogging engines":http://mephistoblog.com/, "bug trackers":http://lighthouseapp.com/, this site--pretty much everywhere.
 
 |_. textile |_. to |_. html |
 | <notextile>_emphasized_</notextile> | -> | _emphasized_ |
@@ -39,7 +39,8 @@ The "RedCloth Textile Reference Manual":http://redcloth.org/textile can be found
 
 h2. Bugs and contributions
 
-"Bug tracking is on Lighthouse":http://jgarber.lighthouseapp.com/projects/13054-redcloth. *Please only report bugs about RedCloth 4.0.*  The 3.0.4 version's bugs are "many":http://code.whytheluckystiff.net/redcloth/report/2 and "well-known":http://wiki.rubyonrails.com/rails/pages/RedCloth3
+If you find a bug, open an issue and describe the behavior.
+*Please only report bugs about RedCloth 4.*
 
 If you have a change you would like to contribute:
 
@@ -51,4 +52,4 @@ If you have a change you would like to contribute:
 
 h2. Community
 
-Have a question about RedCloth or want to follow its latest developments?  Join "the mailing list":http://rubyforge.org/mailman/listinfo/redcloth-upwards.
+Have a question about RedCloth or want to follow its latest developments? Open an issue or if you see the Discussions tab.
