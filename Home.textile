@@ -1,55 +1,46 @@
 h2. About RedCloth
 
-RedCloth is a module for using Textile in Ruby. Textile is a simple text format that can be converted to HTML. It's used on wikis, "blogging engines":http://mephistoblog.com/, "bug trackers":http://lighthouseapp.com/, this site--pretty much everywhere.
+RedCloth is a Ruby library for converting Textile into HTML. Textile is a plain-text format for writing documents with elements such as links, lists, and emphasis.
 
-|_. textile |_. to |_. html |
-| <notextile>_emphasized_</notextile> | -> | _emphasized_ |
-| <notextile>*strong*</notextile> | -> | *strong* |
-| <notextile>"Ruby on Rails":http://www.rubyonrails.org</notextile> | -> | "Ruby on Rails":http://www.rubyonrails.org |
-| <notextile>* an item<br/> * and another</notextile> | -> | <ul><li>an item</li><li>and another</li></ul> |
-| <notextile># one<br/> # two</notextile> | -> | <ol><li>one</li><li>two</li></ol> |
+|_. Textile |_. Rendered HTML |
+| <notextile>_emphasized_</notextile> | _emphasized_ |
+| <notextile>*strong*</notextile> | *strong* |
+| <notextile>"Ruby on Rails":https://rubyonrails.org/</notextile> | "Ruby on Rails":https://rubyonrails.org/ |
+| <notextile>* an item<br/> * and another</notextile> | <ul><li>an item</li><li>and another</li></ul> |
+| <notextile># one<br/> # two</notextile> | <ol><li>one</li><li>two</li></ol> |
 
-Try it out at the "RedCloth Textile Dingus" (original link was http://redcloth.org/try-redcloth/ but it is not up & running), so if you read this and want to try it out, please create an issue.
+Open "Try RedCloth":https://jgarber.github.io/redcloth/#try-redcloth to edit Textile and preview the rendered HTML in your browser.
 
 h2. Installing
 
-h3. Using RubyGems
+Install "RedCloth from RubyGems":https://rubygems.org/gems/RedCloth.
 
-<pre><code>$ gem install RedCloth</code></pre>
+bc. gem install RedCloth
 
-_*NB:* RedCloth is UpperCamelCase, not lowercase.  If you try @gem install redcloth@ you'll get @ERROR:  could not find redcloth locally or in a repository@._
+Use @RedCloth@ as the gem name and @require 'redcloth'@ in Ruby code.
 
-h3. From source
+bc. require 'redcloth'
+RedCloth.new('This is *Textile*.').to_html
 
-To install from source, get it from the repository: 
+See the "API reference":https://gemdocs.org/gems/RedCloth/latest/ and the README's "usage examples":https://github.com/jgarber/redcloth#using-redcloth.
 
-<pre>
-<code>
-$ git clone git://github.com/jgarber/redcloth.git
-$ cd redcloth
-$ rake install
-</pre>
-</code>
+h3. Compiling from a Git checkout
 
-You'll need the latest "Ragel":http://www.cs.queensu.ca/~thurston/ragel/ to compile it.
+bc. git clone https://github.com/jgarber/redcloth.git
+cd redcloth
+
+Follow the "checkout build instructions":https://github.com/jgarber/redcloth#compiling-from-a-checkout for your Ruby implementation. Building from a checkout uses "Ragel":https://www.colm.net/open-source/ragel/ to generate the scanner. The RubyGems package includes generated scanner code.
 
 h2. Textile Reference Manual
 
-The "RedCloth Textile Reference Manual" (original location: http://redcloth.org/textile is not up & running) can be found on "redcloth.org" (original location: http://redcloth.org is not up & running). If you read this and find yourself interested, please create an issue.
+The "Textile Reference Manual for RedCloth":https://jgarber.github.io/redcloth/ covers Textile syntax with rendered examples you can edit.
 
 h2. Bugs and contributions
 
-If you find a bug, open an issue and describe the behavior.
-*Please only report bugs about RedCloth 4.*
+If you find a bug, "open an issue":https://github.com/jgarber/redcloth/issues/new and include your RedCloth and Ruby versions, a small Textile example, and the output you expected and received.
 
-If you have a change you would like to contribute:
-
-# fork on GitHub
-# @git clone@ your fork
-# add tests to show how the expected behavior is not occurring
-# write code until the tests pass
-# send a pull request on GitHub
+To contribute a fix, fork the repository, reproduce the bug, add a regression test, and open a pull request. See the "contributor instructions":https://github.com/jgarber/redcloth/blob/master/AGENTS.md for test placement and changelog guidance.
 
 h2. Community
 
-Have a question about RedCloth or want to follow its latest developments? Open an issue or if you see the Discussions tab.
+Ask questions and follow project conversations in "GitHub Discussions":https://github.com/jgarber/redcloth/discussions.
