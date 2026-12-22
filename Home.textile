@@ -28,6 +28,8 @@ h3. Compiling from a Git checkout
 
 bc. git clone https://github.com/jgarber/redcloth.git
 cd redcloth
+bundle install
+bundle exec rake compile
 
 Follow the "checkout build instructions":https://github.com/jgarber/redcloth#compiling-from-a-checkout for your Ruby implementation. Building from a checkout uses "Ragel":https://www.colm.net/open-source/ragel/ to generate the scanner. The RubyGems package includes generated scanner code.
 
